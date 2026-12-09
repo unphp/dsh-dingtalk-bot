@@ -37,6 +37,19 @@ DSH 在指定项目工作区内以 agent 执行，最终回复以 markdown 渲�
 - [docs/DETAIL.md](./docs/DETAIL.md)：使用细节、钉钉开放平台配置步骤、已知限制
 - [INSTALL.md](./INSTALL.md)：跨设备安装与注意事项
 
+## 插件市场索引
+
+[market-index.json](./market-index.json) 是 DeepSeek Harness 插件市场 format-1 索引（已用官方
+`dsh-plugin-market-index` 校验器验证）。仓库公开后：
+
+1. 索引 URL：`https://raw.githubusercontent.com/unphp/dsh-dingtalk-bot/master/market-index.json`
+2. 其他用户在 DSH 的插件市场设置里添加该索引 URL（Discover 页搜索即可安装；市场 bundle 为实验功能，
+   出厂默认关闭且默认无索引源，需用户自行添加）
+3. 安装目标为 commit 钉死的 `git+https://github.com/unphp/dsh-dingtalk-bot.git#<sha>` spec
+
+**发新版本**：bump `package.json` 版本 → 在索引 `versions` 数组头部追加一条指向该发布 commit 的
+条目（git source 需 40 位小写 sha）→ 推送；raw URL 始终提供最新索引内容。
+
 ## 开发说明
 
 - `index.js` 为 Host 半（cordis 插件，`apply(ctx, config)`）；`client.js` 为 Web 设置页半

@@ -1,0 +1,3 @@
+- insert:
+    - id: dingtalk-bot
+      name: '@local/dingtalk-bot'

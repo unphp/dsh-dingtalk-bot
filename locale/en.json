@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "DingTalk bot bridge",
+    "description": "Bridges a DingTalk enterprise internal application bot (Stream mode, no public endpoint required) to DSH: @-mention the bot in a bound chat, and DSH runs the task in the mapped project workspace and replies with the result. Includes a settings page on the Plugins page for credentials, conversation-to-workspace routing, and a sender allowlist.",
+    "detail": "docs/DETAIL.md"
+  }
+}
